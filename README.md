@@ -1,148 +1,93 @@
-<!-- ===================== HEADER ANIMADO (TOPO DO README) ===================== -->
-
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&color=0:0a0014,50:E50914,100:8B0000&fontColor=FFFFFF" alt="" />
-</div>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&color=0:0A0014,45:8B0000,100:E50914&text=Yuri%20Oliveira&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Development%20%7C%20Technology%20%7C%20Innovation&descSize=16&descAlignY=60" alt="Banner Yuri Oliveira" />
 
-<!-- ===================== NOME ESTÁTICO ===================== -->
+  <br />
 
-<div align="center">
-  <h1 style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 34px; color: #E50914; letter-spacing: 5px; margin: 12px 0 4px;">
-    👾 YURI OLIVEIRA 👾
-  </h1>
-  <p style="color:#FF3333; font-size: 15px; letter-spacing: 2px;">⚡ ADS @ IFPE · Ciência da Computação @ Estácio ⚡</p>
-</div>
+  <strong>Análise e Desenvolvimento de Sistemas @ IFPE</strong> • <strong>Ciência da Computação @ Estácio</strong>
 
-<!-- ===================== TÍTULO ANIMADO ===================== -->
+  <br /><br />
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=26&pause=1000&color=E50914&background=00000000&center=true&vCenter=true&width=600&lines=🚀+Desenvolvedor+Full+Stack;☕+Java+%7C+Spring+%7C+TypeScript;🐍+Python+%7C+Django+%7C+Flask;🖥️+Vue+%7C+Next.js+%7C+React;💻+Sempre+codando%2C+After+Hours" alt="Typing SVG" />
-  </a>
-</div>
-
-<br>
-
-<!-- ===================== STACK / TECNOLOGIAS ===================== -->
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=70&text=🛠️%20Tecnologias%20e%20Ferramentas&fontSize=24&fontColor=E50914&fontAlignY=55&font=Montserrat" alt="Tecnologias e Ferramentas" />
-</div>
-
-<div align="center">
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="42" alt="Java" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="42" alt="Spring" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="JavaScript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="42" alt="TypeScript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="42" alt="HTML5" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="42" alt="CSS3" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="Python" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="42" alt="Django" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/flask/FFFFFF" height="42" alt="Flask" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="42" alt="Vue.js" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="42" alt="Next.js" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="42" alt="C++" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="42" alt="PostgreSQL" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="42" alt="MySQL" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="42" alt="SQLite" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="42" alt="Firebase" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="42" alt="AWS" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="42" alt="Docker" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="42" alt="Linux" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="42" alt="VS Code" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="42" alt="IntelliJ" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="42" alt="Arduino" />
-
-</div>
-
-<br>
-
-<!-- ===================== TÍTULO COMMITS ===================== -->
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=70&text=📊%20Meus%20Commits&fontSize=24&fontColor=E50914&fontAlignY=55&font=Montserrat" alt="Meus Commits" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=E50914&center=true&vCenter=true&width=650&lines=Java+%7C+Spring+Boot+%7C+Python;JavaScript+%7C+TypeScript+%7C+SQL;Back-end+%7C+Front-end+%7C+Software+Engineering;Building+solutions+through+code." alt="Typing SVG" />
 </div>
 
 <br />
 
-<!-- ===================== SNAKE ANIMATION ===================== -->
+## 👨‍💻 Sobre mim
+
+Desenvolvedor em formação focado em **Engenharia de Software** e **Desenvolvimento de Sistemas**, buscando construir aplicações organizadas, escaláveis e voltadas para problemas reais.
+
+- 🎓 **Formação:** Cursando ADS no **IFPE Campus Recife** e Ciência da Computação na **Estácio**.
+- 🚀 **Liderança:** Presidente da **Liga de Engenharia de Software (LES)** — IFPE Campus Recife.
+- 💻 **Foco principal:** Desenvolvimento back-end, construção de APIs e aplicações web completas.
+- ⚙️ **Stack em evolução:** Java, Spring Boot, Python, JavaScript, TypeScript e bancos relacionais.
+
+<br />
+
+## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Yuriportf/Yuriportf/output/snake.svg" alt="Snake animation" width="80%" />
+  <img src="https://skillicons.dev/icons?i=java,spring,python,django,flask,cpp,html,css,js,ts,vue,react,nextjs,postgres,mysql,sqlite,firebase,git,github,docker,aws,linux,vscode,idea,arduino&theme=dark&perline=15" alt="Tecnologias e ferramentas" />
 </div>
 
-<br>
-<!-- ===================== ESTATÍSTICAS LEVES ===================== -->
+<br />
 
-<div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Yuriportf&show_icons=true&hide_title=true&hide_border=true&bg_color=0A0014&text_color=FFFFFF&icon_color=E50914&include_all_commits=true&count_private=true" height="150" alt="GitHub statistics" /> </div>
+## 🚀 Projetos e foco de estudo
 
-<br>
+Acredito que a melhor forma de evoluir na programação é colocando a mão no código e resolvendo problemas reais. Atualmente, meus projetos e estudos giram em torno de:
 
-<!-- ===================== VISITAS ===================== -->
+- **APIs e Serviços:** Desenvolvimento de back-end com **Java**, **Spring Boot** e **Python**.
+- **Engenharia de Software:** Arquitetura limpa, organização de código, testes e boas práticas.
+- **Aplicações Web:** Integração ponta a ponta entre front-end, back-end e bancos de dados.
+- **Automação e Dados:** Criação de scripts e soluções analíticas com **Python**.
 
-<div align="center"> <img src="https://visitor-badge.laobi.icu/badge?page_id=Yuriportf.Yuriportf&left_color=E50914&right_color=E50914" alt="Visitor badge" /> </div>
-
-
-<!-- ===================== LINKS SOCIAIS ===================== -->
-
-<div align="center" style="background: linear-gradient(135deg, #8B0000, #E50914); padding: 20px; border-radius: 12px; margin-top: 16px;">
-
-  <a href="mailto:ysoli7777@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0A0014?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Gmail" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/yuri-oliveira-aqui">
-    <img src="https://img.shields.io/badge/LinkedIn-0A0014?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
-  </a>
-
-  <a href="https://discord.com/users/967015974580658226">
-    <img src="https://img.shields.io/badge/Discord-0A0014?style=for-the-badge&logo=discord&logoColor=FFFFFF" alt="Discord" />
-  </a>
-
-  <a href="https://www.instagram.com/_yurioliv_/">
-    <img src="https://img.shields.io/badge/Instagram-0A0014?style=for-the-badge&logo=instagram&logoColor=FFFFFF" alt="Instagram" />
-  </a>
-
-  <a href="https://x.com/ysolivcod">
-    <img src="https://img.shields.io/badge/Twitter-0A0014?style=for-the-badge&logo=twitter&logoColor=FFFFFF" alt="Twitter" />
-  </a>
-
-  <a href="https://www.facebook.com/profile.php?id=100082949528674">
-    <img src="https://img.shields.io/badge/Facebook-0A0014?style=for-the-badge&logo=facebook&logoColor=FFFFFF" alt="Facebook" />
-  </a>
-
-  <a href="https://t.me/+5547997089153">
-    <img src="https://img.shields.io/badge/Telegram-0A0014?style=for-the-badge&logo=telegram&logoColor=FFFFFF" alt="Telegram" />
-  </a>
-
-</div>
-
-<!-- ===================== FOOTER ANIMADO ===================== -->
+<br />
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:8B0000,50:E50914,100:0a0014&fontColor=FFFFFF" alt="" />
+  <a href="https://github.com/Yuriportf?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-E50914?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" />
+  </a>
+</div>
+
+<br />
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Yuriportf&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0A0014&title_color=E50914&text_color=FFFFFF&icon_color=E50914" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuriportf&layout=compact&hide_border=true&bg_color=0A0014&title_color=E50914&text_color=FFFFFF" alt="Top Languages" />
+
+  <br /><br />
+
+  <img width="85%" src="https://streak-stats.demolab.com?user=Yuriportf&hide_border=true&background=0A0014&ring=E50914&fire=E50914&currStreakLabel=E50914&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=8B0000" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+
+<a href="mailto:ysoli7777@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-E50914?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://www.linkedin.com/in/yuri-oliveira-aqui">
+  <img src="https://img.shields.io/badge/LinkedIn-E50914?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://discord.com/users/967015974580658226">
+  <img src="https://img.shields.io/badge/Discord-E50914?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+</a>
+<a href="https://www.instagram.com/_yurioliv_/">
+  <img src="https://img.shields.io/badge/Instagram-E50914?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://x.com/ysolivcod">
+  <img src="https://img.shields.io/badge/X-E50914?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
+</a>
+
+<br><br>
+
+**Aberto a conexões, oportunidades e colaboração em projetos de tecnologia.**
+
+<img src="https://komarev.com/ghpvc/?username=Yuriportf&label=VISITAS%20AO%20PERFIL&color=E50914&style=flat-square" alt="Contador de visitas" />
+
+</div>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0A0014,45:8B0000,100:E50914" alt="Footer" />
 </div>
